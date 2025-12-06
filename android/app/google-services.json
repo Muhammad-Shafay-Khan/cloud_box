@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1090488105274",
+    "project_id": "cloudbox-d1b09",
+    "storage_bucket": "cloudbox-d1b09.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1090488105274:android:0222ce69c941d040477803",
+        "android_client_info": {
+          "package_name": "com.example.cloud_box"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnO4f5WsAO-8bC3IS4R7EGtCqK_Pv-QxU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
